@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T17:30:05.740Z",
+  "updatedAt": "2026-12-28T17:44:49.867Z",
   "mirrors": [
     "https://recog.yisejilu.com/",
     "https://roco-recog-packs.pages.dev/",
@@ -11,7 +11,7 @@
     "devices": [
       "手机",
       "平板",
-      "特殊",
+      "其他",
       "电脑"
     ]
   },
@@ -47,7 +47,7 @@
       ],
       "models": [
         "小米平板",
-        "MatePad",
+        "华为 MatePad",
         "1920×1262",
         "2560×1600",
         "16:10"
@@ -71,17 +71,19 @@
     },
     {
       "id": "tablet-4-3",
-      "name": "方屏平板 4:3",
+      "name": "方屏平板 4:3 / 7:5",
       "deviceClass": "tablet",
       "tags": [
         "平板",
         "4:3",
-        "高清"
+        "7:5"
       ],
       "models": [
-        "iPad",
+        "OPPO Pad",
+        "一加平板",
+        "2800×2000",
         "2048×1536",
-        "2360×1640",
+        "7:5",
         "4:3"
       ],
       "ratioRange": [
@@ -90,16 +92,16 @@
       ],
       "minShortEdgePx": 720,
       "resTier": "high",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minEngineVersion": 1,
-      "desc": "2048×1536 / 2360×1640 方屏平板",
+      "desc": "2800×2000 / 2048×1536 等 7:5 / 4:3 方屏平板",
       "keywords": [],
       "deviceClasses": [
         "tablet"
       ],
-      "sizeBytes": 1195,
+      "sizeBytes": 1185,
       "url": "layouts/tablet-4-3.json",
-      "sha256": "7a4c4d02c7dd87b39589bc09170cda2c735c36fcd6d20ab9c674cebc282c1bb9"
+      "sha256": "a3a4ccdef39eb954f3f0e6822a66afbc847ebb43f10158f65f97a3bd51066194"
     },
     {
       "id": "tablet-3-2",
@@ -202,9 +204,9 @@
     {
       "id": "special-foldable",
       "name": "折叠屏内屏（近方屏）",
-      "deviceClass": "special",
+      "deviceClass": "other",
       "tags": [
-        "特殊",
+        "其他",
         "折叠屏",
         "1.1~1.25"
       ],
@@ -222,16 +224,16 @@
       ],
       "minShortEdgePx": 720,
       "resTier": "high",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minEngineVersion": 1,
       "desc": "大折叠展开态近方屏专项优化",
       "keywords": [],
       "deviceClasses": [
-        "special"
+        "other"
       ],
       "sizeBytes": 1349,
       "url": "layouts/special-foldable.json",
-      "sha256": "7786ed59fd9ff468f6499e39fd9515f78d9e63b290f3c4d9ecb71772d6abb244"
+      "sha256": "dc8f733e7e9392c9bbf77ae0d75ec5a58709357396728ba3335be746e28d3984"
     },
     {
       "id": "desktop-16-9",

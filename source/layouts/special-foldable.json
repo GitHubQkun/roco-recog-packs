@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "layoutId": "special-foldable",
   "name": "折叠屏内屏（近方屏）",
-  "tags": ["特殊", "折叠屏", "1.1~1.25"],
+  "tags": ["其他", "折叠屏", "1.1~1.25"],
   "models": ["Mate X", "Galaxy Z Fold", "Find N", "Mix Fold", "vivo X Fold", "折叠屏"],
   "version": "1.0.0",
   "defaultRegions": {
@@ -36,7 +36,7 @@
     "mobileConfirmFrames": 2
   },
   "battleClassifier": {
-    "minChatScore": 0.75,
+    "minChatScore": 0.72,
     "normalVetoScore": 0.85,
     "normalVetoMargin": 0.10,
     "minScore": 0.80,

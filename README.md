@@ -1,23 +1,14 @@
-# roco-recog-packs
+# 洛克异色记录本 · 识别模板与规则仓库
 
-洛克异色记录本 App 识别模板与规则热更新静态仓库（仅含模板素材与 JSON 规则，不含可执行代码）。
+本仓库用于托管 Android 端辅助记录工具 **「洛克异色记录本」** 的本地屏幕识别静态模板与规则配置（包含赛季识别模板、设备比例布局参数及数字签名校验文件），仅用于提升客户端在不同屏幕比例与分辨率下的识别适配能力。
 
-- 主访问地址（Cloudflare Pages）：`https://recog.yisejilu.com/`
-- 备选访问地址：`https://roco-recog-packs.pages.dev/`
-- 国内镜像（Gitee）：`https://gitee.com/zhiun/roco-recog-packs/raw/main/`
-- 国际镜像（GitHub）：`https://raw.githubusercontent.com/GitHubQkun/roco-recog-packs/main/`
+## 免责声明
 
-## 发布新赛季/新设备模板流程
+- 本项目及本仓库为**个人开发者独立维护的非官方玩家辅助工具资源**，与《洛克王国》及《洛克王国：世界》游戏官方、腾讯公司及相关权利方**不存在任何隶属、授权、合作或代理关系**。
+- 仓库内仅包含静态图像特征与布局配置数据，不包含任何可执行程序、脚本或修改游戏内存/数据的代码。
 
-1. 修改 `source/manifest.json`、`source/seasons/<id>/` 或 `source/layouts/<id>.json`。
-2. 在主工程运行签名打包脚本（生成 `public/` 与 ECDSA P-256 签名 `public/index.json.sig`）：
-   ```powershell
-   node d:\1ROCO\roco-startup-pack\tools\build-recog-pack.js --repo d:\1ROCO\roco-recog-packs
-   ```
-3. 提交并双推到 GitHub（触发 Cloudflare Pages 自动部署）与 Gitee：
-   ```powershell
-   git add .
-   git commit -m "update recog packs"
-   git push origin main
-   git push gitee main
-   ```
+## 使用与版权说明
+
+- 本仓库文件仅授权 **「洛克异色记录本」** 官方客户端读取使用。
+- 未经作者书面许可，**禁止任何形式的二次分发、商业使用、盗链或重新打包**。
+- 如有疑问或权利相关反馈，请联系：`yisejilu@outlook.com`。

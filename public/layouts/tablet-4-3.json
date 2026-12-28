@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "layoutId": "tablet-4-3",
-  "name": "方屏平板 4:3（iPad 等）",
-  "version": "1.0.0",
+  "name": "方屏平板 4:3 / 7:5",
+  "version": "1.0.1",
   "defaultRegions": {
     "event":  { "x": 0.3100, "y": 0.0750, "w": 0.3800, "h": 0.1200 },
     "review": { "x": 0.2200, "y": 0.6700, "w": 0.5600, "h": 0.0600 },
@@ -25,7 +25,7 @@
     }
   },
   "visionConfig": {
-    "scaleMode": "height",
+    "scaleMode": "auto",
     "scales": [0.85, 1.0, 1.12],
     "enterTh": 0.41,
     "exitTh": 0.29,
@@ -34,7 +34,7 @@
     "mobileConfirmFrames": 2
   },
   "battleClassifier": {
-    "minChatScore": 0.76,
+    "minChatScore": 0.72,
     "normalVetoScore": 0.85,
     "normalVetoMargin": 0.10,
     "minScore": 0.82,

@@ -23,7 +23,7 @@
       "name": "平板 16:10 / 1920×1262",
       "deviceClass": "tablet",
       "tags": ["平板", "16:10", "高清"],
-      "models": ["小米平板", "MatePad", "1920×1262", "2560×1600", "16:10"],
+      "models": ["小米平板", "华为 MatePad", "1920×1262", "2560×1600", "16:10"],
       "ratioRange": [1.48, 1.66],
       "minShortEdgePx": 720,
       "resTier": "high",
@@ -33,16 +33,16 @@
     },
     {
       "id": "tablet-4-3",
-      "name": "方屏平板 4:3",
+      "name": "方屏平板 4:3 / 7:5",
       "deviceClass": "tablet",
-      "tags": ["平板", "4:3", "高清"],
-      "models": ["iPad", "2048×1536", "2360×1640", "4:3"],
+      "tags": ["平板", "4:3", "7:5"],
+      "models": ["OPPO Pad", "一加平板", "2800×2000", "2048×1536", "7:5", "4:3"],
       "ratioRange": [1.25, 1.44],
       "minShortEdgePx": 720,
       "resTier": "high",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minEngineVersion": 1,
-      "desc": "2048×1536 / 2360×1640 方屏平板"
+      "desc": "2800×2000 / 2048×1536 等 7:5 / 4:3 方屏平板"
     },
     {
       "id": "tablet-3-2",
@@ -86,13 +86,13 @@
     {
       "id": "special-foldable",
       "name": "折叠屏内屏（近方屏）",
-      "deviceClass": "special",
-      "tags": ["特殊", "折叠屏", "1.1~1.25"],
+      "deviceClass": "other",
+      "tags": ["其他", "折叠屏", "1.1~1.25"],
       "models": ["Mate X", "Galaxy Z Fold", "Find N", "Mix Fold", "vivo X Fold", "折叠屏"],
       "ratioRange": [1.05, 1.24],
       "minShortEdgePx": 720,
       "resTier": "high",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minEngineVersion": 1,
       "desc": "大折叠展开态近方屏专项优化"
     },
