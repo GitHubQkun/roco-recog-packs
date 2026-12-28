@@ -2,8 +2,8 @@
   "mirrors": [
     "https://recog.yisejilu.com/",
     "https://roco-recog-packs.pages.dev/",
-    "https://gitee.com/zhiun/roco-recog-packs/raw/main/",
-    "https://raw.githubusercontent.com/GitHubQkun/roco-recog-packs/main/"
+    "https://gitee.com/zhiun/roco-recog-packs/raw/main/public/",
+    "https://raw.githubusercontent.com/GitHubQkun/roco-recog-packs/main/public/"
   ],
   "seasons": [
     {
