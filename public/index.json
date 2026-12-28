@@ -1,20 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:05:29.797Z",
+  "updatedAt": "2026-12-28T16:59:45.114Z",
   "mirrors": [
     "https://recog.yisejilu.com/",
     "https://roco-recog-packs.pages.dev/",
     "https://gitee.com/zhiun/roco-recog-packs/raw/main/public/",
     "https://raw.githubusercontent.com/GitHubQkun/roco-recog-packs/main/public/"
   ],
+  "tagCatalog": {
+    "devices": [
+      "手机",
+      "平板",
+      "电脑"
+    ]
+  },
   "seasons": [
     {
       "id": "s5-20261228",
       "seasonCode": "S5",
       "name": "S5 赛季 · 圣龙宝藏",
+      "isCurrent": true,
+      "tags": [
+        "当前赛季",
+        "S5"
+      ],
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "changelog": "初始热更基线：包含 S5 条幅模板、可见性参考点与 OCR 规则，后续新赛季可直接在此增量更新",
+      "changelog": "包含 S5 条幅模板、可见性参考点与 OCR 规则，后续新赛季可直接增量更新",
       "fileCount": 17,
       "sizeBytes": 170004,
       "uncompressedBytes": 207699,
@@ -25,8 +37,13 @@
   "layouts": [
     {
       "id": "tablet-16-10",
-      "name": "安卓平板 16:10 / 1920×1262",
+      "name": "平板 16:10 / 1920×1262",
       "deviceClass": "tablet",
+      "tags": [
+        "平板",
+        "16:10",
+        "高清"
+      ],
       "ratioRange": [
         1.48,
         1.66
@@ -35,15 +52,23 @@
       "resTier": "high",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "实测标定 1920×1262 / 2560×1600 等 16:10 平板横屏识别框与异色 OCR 槽位",
+      "desc": "实测标定 1920×1262 / 2560×1600 等 16:10 平板横屏",
+      "deviceClasses": [
+        "tablet"
+      ],
       "sizeBytes": 1196,
       "url": "layouts/tablet-16-10.json",
       "sha256": "2931b43dffc394df588d32dfa5e105212a6ab5b3bde3cf16890085f92706315e"
     },
     {
       "id": "tablet-4-3",
-      "name": "方屏平板 4:3（iPad 等）",
+      "name": "方屏平板 4:3",
       "deviceClass": "tablet",
+      "tags": [
+        "平板",
+        "4:3",
+        "高清"
+      ],
       "ratioRange": [
         1.25,
         1.44
@@ -52,7 +77,10 @@
       "resTier": "high",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "适配 4:3 方屏平板（如 2048×1536 / 2360×1640），调整顶部奇遇与异色提示槽位",
+      "desc": "适配 2048×1536 / 2360×1640 等 4:3 方屏平板",
+      "deviceClasses": [
+        "tablet"
+      ],
       "sizeBytes": 1195,
       "url": "layouts/tablet-4-3.json",
       "sha256": "7a4c4d02c7dd87b39589bc09170cda2c735c36fcd6d20ab9c674cebc282c1bb9"
@@ -61,6 +89,11 @@
       "id": "tablet-3-2",
       "name": "平板 3:2 比例",
       "deviceClass": "tablet",
+      "tags": [
+        "平板",
+        "3:2",
+        "高清"
+      ],
       "ratioRange": [
         1.45,
         1.54
@@ -69,15 +102,23 @@
       "resTier": "high",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "适配 3:2 平板屏幕（如 2160×1440 / 2800×1840），兼顾宽窄条幅落位",
+      "desc": "适配 2160×1440 / 2800×1840 等 3:2 平板屏幕",
+      "deviceClasses": [
+        "tablet"
+      ],
       "sizeBytes": 1180,
       "url": "layouts/tablet-3-2.json",
       "sha256": "85bef8f83f031bfa5c5cd33af09f368883fe358d3449e31c3266eea42c357fa4"
     },
     {
       "id": "phone-20-9",
-      "name": "主流全面屏手机（19:9 ~ 21:9）",
+      "name": "全面屏手机 19:9 ~ 21:9",
       "deviceClass": "phone",
+      "tags": [
+        "手机",
+        "全面屏",
+        "高清"
+      ],
       "ratioRange": [
         1.95,
         2.45
@@ -86,15 +127,24 @@
       "resTier": "high",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "适配常见全面屏高分手机（2340×1080 / 2640×1216 等），默认精准槽位",
+      "desc": "适配 2340×1080 / 2640×1216 等主流高分全面屏手机",
+      "deviceClasses": [
+        "phone"
+      ],
       "sizeBytes": 1201,
       "url": "layouts/phone-20-9.json",
       "sha256": "50d8fa06bbb6fc9bff932a322b917cceda68cd725bc3a8ba82bdd8da75808c01"
     },
     {
       "id": "phone-16-9-low",
-      "name": "低分辨率 / 16:9 手机与模拟器",
+      "name": "16:9 低分辨率手机 / 模拟器",
       "deviceClass": "phone",
+      "tags": [
+        "手机",
+        "电脑",
+        "16:9",
+        "低分辨率"
+      ],
       "ratioRange": [
         1.67,
         1.94
@@ -103,10 +153,39 @@
       "resTier": "low",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "适配 720p 及以下低分辨率设备与 16:9 画面，放宽尺度搜索与轻度抗模糊阈值",
+      "desc": "适配 720p 及以下低分设备与 16:9 模拟器，增强抗模糊",
+      "deviceClasses": [
+        "phone",
+        "desktop"
+      ],
       "sizeBytes": 1214,
       "url": "layouts/phone-16-9-low.json",
       "sha256": "6e7161ef7ad975a76cbd2c445733c0fd1306097d09098b918e3c6a1aacb1dff8"
+    },
+    {
+      "id": "desktop-16-9",
+      "name": "电脑 / 模拟器 16:9 高清",
+      "deviceClass": "desktop",
+      "tags": [
+        "电脑",
+        "16:9",
+        "高清"
+      ],
+      "ratioRange": [
+        1.67,
+        1.88
+      ],
+      "minShortEdgePx": 720,
+      "resTier": "high",
+      "version": "1.0.0",
+      "minEngineVersion": 1,
+      "desc": "适配 1920×1080 / 2560×1440 电脑端与 16:9 桌面模拟器",
+      "deviceClasses": [
+        "desktop"
+      ],
+      "sizeBytes": 1235,
+      "url": "layouts/desktop-16-9.json",
+      "sha256": "e9199388a7a41d1f51cf309410a40e6399a920e9d5f086ad09700dd3d7f052b1"
     }
   ]
 }
