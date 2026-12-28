@@ -1,0 +1,15 @@
+/index.json
+  Cache-Control: no-cache, max-age=0
+  Access-Control-Allow-Origin: *
+
+/index.json.sig
+  Cache-Control: no-cache, max-age=0
+  Access-Control-Allow-Origin: *
+
+/seasons/*
+  Cache-Control: public, max-age=86400
+  Access-Control-Allow-Origin: *
+
+/layouts/*
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
