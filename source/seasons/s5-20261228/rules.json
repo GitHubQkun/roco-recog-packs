@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "seasonId": "builtin-s5",
+  "seasonCode": "S5",
+  "name": "S5 赛季（内置默认）",
+  "version": "1.0.0",
+  "templateMatchMode": "season_only",
+  "activeTemplateKinds": ["s5_active"],
+  "useBannerVisibility": true,
+  "visibilityFile": "roco_screen_capture/encounter/s5_visibility.tsv",
+  "ocr": {
+    "shiny": {
+      "mustContainAll": ["异色", "精灵"],
+      "looksLikeAny": ["发现", "异色", "精灵"],
+      "cooldownSec": 10.0,
+      "probeIntervalMs": 500
+    },
+    "encounter": {
+      "mode": "regex",
+      "requireOcrConfirm": true,
+      "replacements": {
+        "龙骑士": "龙棋士",
+        "珍惜": "珍稀"
+      },
+      "interferenceRegex": "(?:棋子|棋了).{0,2}(?:过多|太多)|精灵.{0,2}(?:拥|过多)|恢复.{0,2}(?:能量|魔力)|拥挤|拥控|及时清理|无法找回",
+      "specialRegex": "(?:丢下|掉下|丢了).{0,6}异色.{0,3}(?:龙龙|骰|般)|(?:丢下|掉下|丢了).{0,3}珍稀.{0,3}异色",
+      "normalRegex": "(?:邀请|邀清|邀诸).{0,4}(?:一起.{0,2}玩|玩.{0,2}(?:骰|般|投))",
+      "otherRegex": "(?:发现|污染|奇异).{0,4}(?:龙龙|龙骰)",
+      "ignoreKeywords": [],
+      "specialKeywords": [],
+      "specialContextKeywords": [],
+      "normalKeywords": [],
+      "otherKeywords": [],
+      "fallbackSimilarity": {
+        "enabled": false,
+        "normalPhrase": "",
+        "specialPhrase": "",
+        "threshold": 0.72,
+        "margin": 0.12
+      }
+    }
+  },
+  "ballsManifest": "roco_screen_capture/balls/balls.json"
+}

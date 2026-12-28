@@ -1,0 +1,5 @@
+# 保证已签名的静态产物按原始字节原样保存，不做 LF/CRLF 换行转换，避免破坏 ECDSA 签名与 SHA-256
+public/** -text
+*.json eol=lf
+*.sig eol=lf
+*.tsv eol=lf

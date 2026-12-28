@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "layoutId": "phone-20-9",
+  "name": "主流全面屏手机（19:9 ~ 21:9）",
+  "version": "1.0.0",
+  "defaultRegions": {
+    "event":  { "x": 0.2600, "y": 0.0800, "w": 0.4000, "h": 0.2400 },
+    "bag":    { "x": 0.0500, "y": 0.0900, "w": 0.5200, "h": 0.8100 },
+    "review": { "x": 0.1900, "y": 0.7100, "w": 0.3900, "h": 0.1600 },
+    "shiny":  { "x": 0.5200, "y": 0.1300, "w": 0.3500, "h": 0.1500 },
+    "battle": { "x": 0.8780, "y": 0.4710, "w": 0.0790, "h": 0.2900 }
+  },
+  "ocrSlots": {
+    "eventTextSlot": [0.355, 0.150, 0.265, 0.065],
+    "shinySlot":     [0.745, 0.150, 0.250, 0.100],
+    "visibilityBand": {
+      "minW": 0.30,
+      "maxW": 0.42,
+      "minH": 0.12,
+      "maxH": 0.20,
+      "roiWScale": 0.95,
+      "roiHScale": 0.75,
+      "xShift": 0.07,
+      "yOffset": 0.08
+    }
+  },
+  "visionConfig": {
+    "scaleMode": "height",
+    "scales": [0.9, 1.0, 1.1],
+    "enterTh": 0.42,
+    "exitTh": 0.30,
+    "shapeConfirmTh": 0.68,
+    "bannerClassifierTh": 0.50,
+    "mobileConfirmFrames": 2
+  },
+  "battleClassifier": {
+    "minChatScore": 0.78,
+    "normalVetoScore": 0.85,
+    "normalVetoMargin": 0.10,
+    "minScore": 0.82,
+    "minMargin": 0.12
+  }
+}

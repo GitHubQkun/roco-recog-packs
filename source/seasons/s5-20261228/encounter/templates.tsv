@@ -1,0 +1,11 @@
+# name	element	kind	yellow_ratio	local_stability
+tpl_e1_opening_g036.png	1	opening	0.36524	0.44811
+tpl_e1_active_g095.png	1	active	0.41215	0.55479
+tpl_e2_opening_g031.png	2	opening	0.03859	0.12548
+tpl_e2_active_g084.png	2	active	0.02566	0.17885
+tpl_e3_opening_g010.png	3	opening	0.30784	0.01206
+tpl_e3_active_g010.png	3	active	0.30784	0.01206
+tpl_e4_opening_g015.png	4	opening	0.03055	0.18942
+tpl_e4_active_g015.png	4	active	0.03055	0.18942
+tpl_s5_left.png	5	s5_active	0.86236	1.0	0.42
+tpl_s5_active.png	5	s5_active	0.88858	1.0	0.42

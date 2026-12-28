@@ -1,0 +1,177 @@
+{
+  "atlas": "T_UI_SGY_LiuXing_",
+  "templates": [
+    {
+      "name": "tpl_e1_opening_g036.png",
+      "element": 1,
+      "kind": "opening",
+      "source_frame": "LiuXing_1_2_f04.png",
+      "frame_in_element": 36,
+      "alpha_area": 5799,
+      "yellow_ratio": 0.36524,
+      "edge_density": 0.09553,
+      "local_stability": 0.44811,
+      "bbox": [
+        131,
+        32,
+        125,
+        71
+      ],
+      "gray": "tpl_e1_opening_g036_gray.png",
+      "mask": "tpl_e1_opening_g036_mask.png",
+      "yellow": "tpl_e1_opening_g036_yellow.png"
+    },
+    {
+      "name": "tpl_e1_active_g095.png",
+      "element": 1,
+      "kind": "active",
+      "source_frame": "LiuXing_1_3_f31.png",
+      "frame_in_element": 95,
+      "alpha_area": 5629,
+      "yellow_ratio": 0.41215,
+      "edge_density": 0.07053,
+      "local_stability": 0.55479,
+      "bbox": [
+        131,
+        31,
+        125,
+        65
+      ],
+      "gray": "tpl_e1_active_g095_gray.png",
+      "mask": "tpl_e1_active_g095_mask.png",
+      "yellow": "tpl_e1_active_g095_yellow.png"
+    },
+    {
+      "name": "tpl_e2_opening_g031.png",
+      "element": 2,
+      "kind": "opening",
+      "source_frame": "LiuXing_2_1_f31.png",
+      "frame_in_element": 31,
+      "alpha_area": 14408,
+      "yellow_ratio": 0.03859,
+      "edge_density": 0.05587,
+      "local_stability": 0.12548,
+      "bbox": [
+        0,
+        20,
+        256,
+        88
+      ],
+      "gray": "tpl_e2_opening_g031_gray.png",
+      "mask": "tpl_e2_opening_g031_mask.png",
+      "yellow": "tpl_e2_opening_g031_yellow.png"
+    },
+    {
+      "name": "tpl_e2_active_g084.png",
+      "element": 2,
+      "kind": "active",
+      "source_frame": "LiuXing_2_3_f20.png",
+      "frame_in_element": 84,
+      "alpha_area": 13291,
+      "yellow_ratio": 0.02566,
+      "edge_density": 0.05071,
+      "local_stability": 0.17885,
+      "bbox": [
+        0,
+        20,
+        256,
+        89
+      ],
+      "gray": "tpl_e2_active_g084_gray.png",
+      "mask": "tpl_e2_active_g084_mask.png",
+      "yellow": "tpl_e2_active_g084_yellow.png"
+    },
+    {
+      "name": "tpl_e3_opening_g010.png",
+      "element": 3,
+      "kind": "opening",
+      "source_frame": "LiuXing_3_1_f10.png",
+      "frame_in_element": 10,
+      "alpha_area": 523,
+      "yellow_ratio": 0.30784,
+      "edge_density": 0.18164,
+      "local_stability": 0.01206,
+      "bbox": [
+        28,
+        20,
+        204,
+        60
+      ],
+      "gray": "tpl_e3_opening_g010_gray.png",
+      "mask": "tpl_e3_opening_g010_mask.png",
+      "yellow": "tpl_e3_opening_g010_yellow.png"
+    },
+    {
+      "name": "tpl_e3_active_g010.png",
+      "element": 3,
+      "kind": "active",
+      "source_frame": "LiuXing_3_1_f10.png",
+      "frame_in_element": 10,
+      "alpha_area": 523,
+      "yellow_ratio": 0.30784,
+      "edge_density": 0.18164,
+      "local_stability": 0.01206,
+      "bbox": [
+        28,
+        20,
+        204,
+        60
+      ],
+      "gray": "tpl_e3_active_g010_gray.png",
+      "mask": "tpl_e3_active_g010_mask.png",
+      "yellow": "tpl_e3_active_g010_yellow.png"
+    },
+    {
+      "name": "tpl_e4_opening_g015.png",
+      "element": 4,
+      "kind": "opening",
+      "source_frame": "LiuXing_4_1_f15.png",
+      "frame_in_element": 15,
+      "alpha_area": 2619,
+      "yellow_ratio": 0.03055,
+      "edge_density": 0.09011,
+      "local_stability": 0.18942,
+      "bbox": [
+        0,
+        48,
+        134,
+        35
+      ],
+      "gray": "tpl_e4_opening_g015_gray.png",
+      "mask": "tpl_e4_opening_g015_mask.png",
+      "yellow": "tpl_e4_opening_g015_yellow.png"
+    },
+    {
+      "name": "tpl_e4_active_g015.png",
+      "element": 4,
+      "kind": "active",
+      "source_frame": "LiuXing_4_1_f15.png",
+      "frame_in_element": 15,
+      "alpha_area": 2619,
+      "yellow_ratio": 0.03055,
+      "edge_density": 0.09011,
+      "local_stability": 0.18942,
+      "bbox": [
+        0,
+        48,
+        134,
+        35
+      ],
+      "gray": "tpl_e4_active_g015_gray.png",
+      "mask": "tpl_e4_active_g015_mask.png",
+      "yellow": "tpl_e4_active_g015_yellow.png"
+    },
+    {
+      "name": "tpl_s5_active.png",
+      "element": 5,
+      "kind": "s5_active",
+      "source_frame": "img_S5mofa_png.png",
+      "frame_in_element": 0,
+      "alpha_area": 6860,
+      "yellow_ratio": 0.49009,
+      "edge_density": 0.0,
+      "local_stability": 1.0,
+      "season": 5
+    }
+  ]
+}
