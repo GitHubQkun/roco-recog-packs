@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "layoutId": "special-foldable",
+  "name": "折叠屏内屏（近方屏）",
+  "tags": ["特殊", "折叠屏", "1.1~1.25"],
+  "models": ["Mate X", "Galaxy Z Fold", "Find N", "Mix Fold", "vivo X Fold", "折叠屏"],
+  "version": "1.0.0",
+  "defaultRegions": {
+    "event":  { "x": 0.1600, "y": 0.0850, "w": 0.6800, "h": 0.1800 },
+    "bag":    { "x": 0.0400, "y": 0.0950, "w": 0.6000, "h": 0.8000 },
+    "review": { "x": 0.1200, "y": 0.7200, "w": 0.5600, "h": 0.1500 },
+    "shiny":  { "x": 0.6200, "y": 0.1000, "w": 0.3400, "h": 0.1100 },
+    "battle": { "x": 0.8550, "y": 0.4500, "w": 0.1200, "h": 0.3000 }
+  },
+  "ocrSlots": {
+    "eventTextSlot": [0.240, 0.120, 0.520, 0.065],
+    "shinySlot":     [0.640, 0.105, 0.320, 0.095],
+    "visibilityBand": {
+      "minW": 0.36,
+      "maxW": 0.62,
+      "minH": 0.09,
+      "maxH": 0.16,
+      "roiWScale": 0.92,
+      "roiHScale": 0.72,
+      "xShift": 0.02,
+      "yOffset": 0.06
+    }
+  },
+  "visionConfig": {
+    "scaleMode": "auto",
+    "scales": [0.85, 0.95, 1.0, 1.08, 1.15],
+    "enterTh": 0.40,
+    "exitTh": 0.28,
+    "shapeConfirmTh": 0.65,
+    "bannerClassifierTh": 0.48,
+    "mobileConfirmFrames": 2
+  },
+  "battleClassifier": {
+    "minChatScore": 0.75,
+    "normalVetoScore": 0.85,
+    "normalVetoMargin": 0.10,
+    "minScore": 0.80,
+    "minMargin": 0.12
+  }
+}

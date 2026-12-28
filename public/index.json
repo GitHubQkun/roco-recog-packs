@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:59:45.114Z",
+  "updatedAt": "2026-12-28T17:30:05.740Z",
   "mirrors": [
     "https://recog.yisejilu.com/",
     "https://roco-recog-packs.pages.dev/",
@@ -11,6 +11,7 @@
     "devices": [
       "手机",
       "平板",
+      "特殊",
       "电脑"
     ]
   },
@@ -18,7 +19,7 @@
     {
       "id": "s5-20261228",
       "seasonCode": "S5",
-      "name": "S5 赛季 · 圣龙宝藏",
+      "name": "S5 圣龙宝藏",
       "isCurrent": true,
       "tags": [
         "当前赛季",
@@ -26,7 +27,7 @@
       ],
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "changelog": "包含 S5 条幅模板、可见性参考点与 OCR 规则，后续新赛季可直接增量更新",
+      "changelog": "S5 条幅模板与 OCR 规则",
       "fileCount": 17,
       "sizeBytes": 170004,
       "uncompressedBytes": 207699,
@@ -44,6 +45,13 @@
         "16:10",
         "高清"
       ],
+      "models": [
+        "小米平板",
+        "MatePad",
+        "1920×1262",
+        "2560×1600",
+        "16:10"
+      ],
       "ratioRange": [
         1.48,
         1.66
@@ -52,7 +60,8 @@
       "resTier": "high",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "实测标定 1920×1262 / 2560×1600 等 16:10 平板横屏",
+      "desc": "1920×1262 / 2560×1600 平板横屏",
+      "keywords": [],
       "deviceClasses": [
         "tablet"
       ],
@@ -69,6 +78,12 @@
         "4:3",
         "高清"
       ],
+      "models": [
+        "iPad",
+        "2048×1536",
+        "2360×1640",
+        "4:3"
+      ],
       "ratioRange": [
         1.25,
         1.44
@@ -77,7 +92,8 @@
       "resTier": "high",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "适配 2048×1536 / 2360×1640 等 4:3 方屏平板",
+      "desc": "2048×1536 / 2360×1640 方屏平板",
+      "keywords": [],
       "deviceClasses": [
         "tablet"
       ],
@@ -94,6 +110,12 @@
         "3:2",
         "高清"
       ],
+      "models": [
+        "MatePad Pro",
+        "2160×1440",
+        "2800×1840",
+        "3:2"
+      ],
       "ratioRange": [
         1.45,
         1.54
@@ -102,7 +124,8 @@
       "resTier": "high",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "适配 2160×1440 / 2800×1840 等 3:2 平板屏幕",
+      "desc": "2160×1440 / 2800×1840 平板",
+      "keywords": [],
       "deviceClasses": [
         "tablet"
       ],
@@ -119,6 +142,13 @@
         "全面屏",
         "高清"
       ],
+      "models": [
+        "2340×1080",
+        "2400×1080",
+        "2640×1216",
+        "20:9",
+        "21:9"
+      ],
       "ratioRange": [
         1.95,
         2.45
@@ -127,7 +157,8 @@
       "resTier": "high",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "适配 2340×1080 / 2640×1216 等主流高分全面屏手机",
+      "desc": "主流高分全面屏手机",
+      "keywords": [],
       "deviceClasses": [
         "phone"
       ],
@@ -137,13 +168,19 @@
     },
     {
       "id": "phone-16-9-low",
-      "name": "16:9 低分辨率手机 / 模拟器",
+      "name": "16:9 低分辨率手机",
       "deviceClass": "phone",
       "tags": [
         "手机",
-        "电脑",
         "16:9",
         "低分辨率"
+      ],
+      "models": [
+        "1280×720",
+        "720p",
+        "540p",
+        "16:9",
+        "低分"
       ],
       "ratioRange": [
         1.67,
@@ -153,14 +190,48 @@
       "resTier": "low",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "适配 720p 及以下低分设备与 16:9 模拟器，增强抗模糊",
+      "desc": "720p 及以下低分手机",
+      "keywords": [],
       "deviceClasses": [
-        "phone",
-        "desktop"
+        "phone"
       ],
       "sizeBytes": 1214,
       "url": "layouts/phone-16-9-low.json",
       "sha256": "6e7161ef7ad975a76cbd2c445733c0fd1306097d09098b918e3c6a1aacb1dff8"
+    },
+    {
+      "id": "special-foldable",
+      "name": "折叠屏内屏（近方屏）",
+      "deviceClass": "special",
+      "tags": [
+        "特殊",
+        "折叠屏",
+        "1.1~1.25"
+      ],
+      "models": [
+        "Mate X",
+        "Galaxy Z Fold",
+        "Find N",
+        "Mix Fold",
+        "vivo X Fold",
+        "折叠屏"
+      ],
+      "ratioRange": [
+        1.05,
+        1.24
+      ],
+      "minShortEdgePx": 720,
+      "resTier": "high",
+      "version": "1.0.0",
+      "minEngineVersion": 1,
+      "desc": "大折叠展开态近方屏专项优化",
+      "keywords": [],
+      "deviceClasses": [
+        "special"
+      ],
+      "sizeBytes": 1349,
+      "url": "layouts/special-foldable.json",
+      "sha256": "7786ed59fd9ff468f6499e39fd9515f78d9e63b290f3c4d9ecb71772d6abb244"
     },
     {
       "id": "desktop-16-9",
@@ -171,6 +242,12 @@
         "16:9",
         "高清"
       ],
+      "models": [
+        "Windows",
+        "1920×1080",
+        "2560×1440",
+        "电脑"
+      ],
       "ratioRange": [
         1.67,
         1.88
@@ -179,7 +256,8 @@
       "resTier": "high",
       "version": "1.0.0",
       "minEngineVersion": 1,
-      "desc": "适配 1920×1080 / 2560×1440 电脑端与 16:9 桌面模拟器",
+      "desc": "1920×1080 / 2560×1440 电脑端",
+      "keywords": [],
       "deviceClasses": [
         "desktop"
       ],
